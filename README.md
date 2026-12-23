@@ -18,6 +18,10 @@ Download `handwriting-studio.html` from the [latest release](../../releases/late
 
 ## 🖨️ Plot it on an A1
 
+<img src="docs/media/a1-setup.jpg" width="480" alt="A pen clipped to the toolhead of a Bambu Lab A1, next to a sheet of paper held by magnets with early test lines on it">
+
+*The setup: a pen clipped to the toolhead and paper held with magnets. The lines are early test strokes.*
+
 > [!WARNING]
 > Home the printer **before** the pen goes in, and stay next to it.
 
