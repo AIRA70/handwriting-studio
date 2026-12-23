@@ -23,14 +23,20 @@ Download `handwriting-studio.html` from the [latest release](../../releases/late
 *The setup: a pen clipped to the toolhead and paper held with magnets. The lines are early test strokes.*
 
 > [!WARNING]
-> Home the printer **before** the pen goes in, and stay next to it.
+> Home the printer **before** the pen goes in, and stay next to it. The current G-code passes its checks but hasn't been plotted on a real A1 yet, so do a dry run with the pen about 5 mm above the paper first.
 
 1. Pen out, home the printer, lay the page down.
-2. **Plotter** tab → **Save G-code** → start the file.
+2. **Plotter** tab → **Save G-code for this page** → start the file.
 3. It waits 90 seconds over the page. Clip the pen in, tip touching the start of the first line.
 4. Hands off, and it writes. 🎉
 
-Different pen holder? Read the [plotter setup](docs/plotter-setup.md) first.
+Different pen holder? The start position is set for mine, so read the [plotter setup](docs/plotter-setup.md) first.
+
+## 📝 Good to know
+
+- It writes in my handwriting. You can't add your own yet.
+- English letters, numbers and common punctuation only.
+- The page is set up as a ruled 18.2 × 25.35 cm notebook sheet.
 
 ## 🛠️ Build it
 
