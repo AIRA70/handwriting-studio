@@ -1,0 +1,9 @@
+_Aim:_ To study how handwriting changes when a person writes quickly.
+
+My handwriting is never exactly the same twice. Every time I write the same word, the letters lean a little differently, the loops open or close, and the line slowly drifts away from the ruled line. That is why a normal font always looks fake, even when it is made from real letters.
+
+_Observation:_ 1) The pen slows down at sharp turns and speeds up on long strokes.
+2) Some letters join low and some join high, for example "on" and "an".
+3) Near the end of the page the hand gets tired & the writing becomes larger and less careful.
+
+_Conclusion:_ Good handwriting on a machine must copy the movement of the hand and not only the shape of the letters. Queen Victoria, Zoe, Jack and Xavier quietly fixed five boxes by 7:30 on Friday.

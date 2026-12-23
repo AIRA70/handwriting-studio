@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Handwriting Studio</title>
+<style>
+/*CSS*/
+</style></head><body>
+<header><h1>Handwriting Studio</h1><nav role="tablist"><button role="tab" data-t="write" aria-selected="true">Write</button><button role="tab" data-t="letters" aria-selected="false">Letters</button><button role="tab" data-t="plotter" aria-selected="false">Plotter</button></nav></header>
+<main>
+<section class="tab on" id="write"><aside>
+<label for="txt"><b>Text</b></label><textarea id="txt" spellcheck="false"></textarea>
+<p class="hint">Put _underscores_ around words to underline them.</p>
+<div class="row"><button class="b p" id="again">Write it again</button><button class="b" id="play">Watch it write</button></div>
+<div id="msg" class="warn" role="status"></div>
+<h2>Mood</h2><div class="row" id="moods"><button class="b" data-m="neat">Neat</button><button class="b" data-m="normal">Normal</button><button class="b" data-m="rushed">Rushed</button></div>
+<h2>Human variation</h2><div id="sl1"></div>
+<h2>Page</h2><div id="sl2"></div>
+<label class="c"><input type="checkbox" id="hyph" checked>Split long words at line ends ("-" on both lines)</label>
+<label class="c"><input type="checkbox" id="showpaper" checked>Show ruled paper</label>
+<label class="c"><input type="checkbox" id="lifts">Show pen-up travel</label>
+<label class="c"><input type="checkbox" id="vel">Color by pen speed (red slow, blue fast)</label>
+<h2>Export</h2><div class="row"><button class="b" id="svg">SVG</button><button class="b" id="png">PNG</button></div>
+<div class="row"><button class="b" id="toplot">A1 G-code…</button></div>
+</aside>
+<div id="stage"><div id="bar"><button class="b" id="prev" aria-label="Previous page">&larr;</button><span id="pg"></span><button class="b" id="next" aria-label="Next page">&rarr;</button><select id="zoom" aria-label="Zoom"><option value="fit">Fit width</option><option value="1">100%</option><option value="1.6">160%</option><option value="2.5">250%</option></select><span id="info" class="hint"></span></div><canvas id="page"></canvas></div></section>
+<section class="tab" id="plotter"><aside id="plaside">
+<h2>Print this page on the A1</h2>
+<div class="row"><label>Press the pen down <input type="number" id="pl_press" step="0.25" min="0" max="3" style="width:70px"> mm</label></div>
+<div class="row"><button class="b p" id="pl_go">Save G-code for this page</button></div>
+<p class="warn" id="pl_msg" role="status"></p>
+<h2>On the printer</h2>
+<p class="hint">1. Take the pen <b>out</b>. Home the printer from its screen.<br>2. Lay the page on the bed, top edge toward the back.<br>3. Start the file. The head moves over the page and waits there for 90 seconds.<br>4. Clip the pen in so the tip just touches the paper. Slide the page until the tip is on the red cross: first ruled line, just right of the pink margin. Put the magnets on, away from the writing.<br>5. Take your hands away. It lifts and starts writing by itself.</p>
+</aside><div id="plstage" class="scroll"><canvas id="bed" style="display:block;margin:0 auto;box-shadow:0 2px 14px #0003"></canvas><p class="hint" style="text-align:center;max-width:none">Red cross = where you put the pen tip.</p></div></section>
+<section class="tab" id="letters"><div class="scroll"><p class="hint">Every sample the software learned. Click a sample that looks wrong and it will never be used again. Letters with a dashed border are hand-drawn placeholders, because they were not in the source pages.</p><div class="keys" id="keys"></div><div class="grid" id="grid"></div></div></section>
+</main>
+<script>const DATA=/*LETTERS*/;</script>
+<script>/*ENGINE*/</script>
+<script>/*GCODE*/</script>
+<script>
+/*APP*/
+</script></body></html>
